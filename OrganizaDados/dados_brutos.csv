@@ -1,0 +1,52 @@
+produto,quantidade,vendedor,data,preco
+Mouse ,2,Ana ,01/01/2024,50
+Monitor,1,Pedro,2024-01-02,900
+Teclado,,Carlos,1-1-24,120
+Mouse,3,Carlos ,03/01/2024 ,50
+mouse,1, ana,2024/01/02,50
+MOUSE,2,Ana,02-01-2024,50
+Monitor ,1,PEDRO,02/01/24,
+Teclado,null,Carlos,2024/01/01,120
+Mouse,1,Ana,,50
+mouse,2,Ana,2024-01-01, 50
+Mouse,,Ana,01/01/2024,50
+,1,Pedro,2024/01/03,900
+Mouse,NaN,Ana,2024-01-04,50
+Teclado,2,,2024-01-05,120
+Monitor,1,Pedro,NULL,900
+Mouse,4,Ana,04/01/2024,50
+mouse,1,ANA,2024-01-05,50
+Monitor,2,Pedro ,05-01-2024,900
+Teclado,3,Carlos,2024/01/06,120
+Mouse,2,Ana,06/01/2024,50
+MOUSE,1, Ana,2024-01-07,50
+Monitor,1,PEDRO,07/01/2024,900
+Teclado,NaN,Carlos,2024-01-08,120
+Mouse,3,Ana,2024/01/08,50
+Mouse,2,Ana ,08-01-2024,50
+Monitor,1,Pedro,2024-01-09,900
+Teclado,2,Carlos,09/01/24,120
+mouse,1,ana,2024-01-10,50
+Mouse,,Ana,10/01/2024,50
+Monitor,1,Pedro ,2024/01/11,900
+Teclado,2,Carlos ,11-01-2024,120
+Mouse,3,Ana,2024-01-12,50
+mouse,1, ANA ,12/01/2024,50
+Monitor,1,PEDRO,2024/01/13,900
+Teclado,2,Carlos,13-01-2024,120
+Mouse,2,Ana,2024-01-14,50
+Mouse,1,Ana,14/01/2024,50
+Monitor,,Pedro,2024/01/15,900
+Teclado,2,Carlos,15-01-2024,120
+mouse,1,ana,2024-01-16,50
+Mouse,2,Ana,16/01/2024,50
+Monitor,1,PEDRO,2024/01/17,900
+Teclado,3,Carlos,17/01/2024,120
+Mouse,2,Ana,2024-01-18,50
+mouse,1,Ana,18/01/2024,50
+Monitor,1,Pedro,2024/01/19,900
+Teclado,,Carlos,19-01-2024,120
+Mouse,2,Ana,2024-01-20,50
+Mouse,1,Ana ,20/01/2024,50
+Monitor,1,PEDRO,2024/01/21,900
+Teclado,2,Carlos,21-01-2024,120
